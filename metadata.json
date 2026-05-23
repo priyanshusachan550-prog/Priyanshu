@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Concept KingDom",
+  "description": "Comprehensive K-12 study materials, past papers, video tutorials, and live classes for students from class 6 to 12.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
